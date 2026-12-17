@@ -1,4 +1,8 @@
 # FakerLib.Net
+
+[![NuGet Version](https://img.shields.io/nuget/v/Clash)](https://www.nuget.org/packages/Clash)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/Clash)](https://www.nuget.org/packages/Clash)
+
 This is the official repository of the FakerLib.Net dummy data generator library for .NET
 
 ### What is FakerLib.Net?
